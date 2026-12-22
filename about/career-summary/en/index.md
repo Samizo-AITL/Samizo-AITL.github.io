@@ -91,6 +91,36 @@ abstracted from non-public materials and structured for reproducibility and know
 
 ---
 
+📚 Publications & Patents
+
+Published research and patent activities in magnetic devices, semiconductor devices, and piezoelectric MEMS.
+
+Research Publications (1996–1997)
+
+• Effects of Magnetic Layer Surface Irregularities on Thin-Film Reactor Characteristics
+• Resistivity of Magnetic Films and Coil Conductors in Multilayer Microreactors
+• Loss Analysis and Reduction of Thin-Film Reactors for Switching Power Supplies
+
+🔗 CiNii Research — Shinichi Samizo
+
+Patent Applications (2003–2012)
+
+|Field        |Technical Theme                                        |Patent Publication                                                 |
+|-------------|-------------------------------------------------------|-------------------------------------------------------------------|
+|Semiconductor|DRAM Capacitor Dielectric Defect Reduction             |[JP2004342789A](https://patents.google.com/patent/JP2004342789A/en)|
+|Semiconductor|MOSFET Salicide Formation                              |[JP2006269745A](https://patents.google.com/patent/JP2006269745A/en)|
+|Semiconductor|Circuit Characteristic Adjustment via Mechanical Stress|[JP4811581B2](https://patents.google.com/patent/JP4811581B2/en)    |
+|MEMS         |PZT Piezoelectric Characteristic Control               |[JP2011073356A](https://patents.google.com/patent/JP2011073356A/en)|
+|MEMS         |Lower Electrode Evaluation                             |[JP2011073357A](https://patents.google.com/patent/JP2011073357A/en)|
+|MEMS         |Upper Electrode Evaluation                             |[JP2011073358A](https://patents.google.com/patent/JP2011073358A/en)|
+|MEMS         |Early In-Process Defect Detection                      |[JP2013159036A](https://patents.google.com/patent/JP2013159036A/en)|
+
+3 research topics / 4 publications (2 as first author) / 7 patent applications (6 as sole inventor) / 1 confirmed patent grant
+
+────────
+
+---
+
 > ⚠️ **Note**  
 > The technical content on this page is abstracted for educational  
 > and organizational purposes and does not represent actual manufacturing  
