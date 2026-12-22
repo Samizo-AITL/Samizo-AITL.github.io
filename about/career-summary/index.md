@@ -82,6 +82,34 @@ description: "制御・半導体・インクジェット・教育を貫く技術
 
 ---
 
+## 📚 Publications & Patents — 論文・特許実績
+
+磁気デバイス・半導体・圧電MEMSにおける公開研究・発明実績。
+
+### 学会研究報告（1996〜1997）
+
+- 薄膜リアクトルの磁気特性に与える磁性層凹凸の影響
+- 積層マイクロリアクトルの磁性膜とコイル導体の抵抗率
+- スイッチング電源用薄膜リアクトルの損失解析と低減
+
+🔗 [CiNii Research — 三溝真一](https://cir.nii.ac.jp/all?q=%E4%B8%89%E6%BA%9D%E7%9C%9F%E4%B8%80)
+
+### 特許出願（2003〜2012）
+
+|分野  |技術テーマ          |公開・登録公報                                                            |
+|----|---------------|-------------------------------------------------------------------|
+|半導体 |DRAM 容量絶縁膜の欠陥低減|[JP2004342789A](https://patents.google.com/patent/JP2004342789A/ja)|
+|半導体 |MOSFET サリサイド形成 |[JP2006269745A](https://patents.google.com/patent/JP2006269745A/ja)|
+|半導体 |機械的応力による回路特性調整 |[JP4811581B2](https://patents.google.com/patent/JP4811581B2/ja)    |
+|MEMS|PZT 圧電特性管理     |[JP2011073356A](https://patents.google.com/patent/JP2011073356A/ja)|
+|MEMS|下部電極評価         |[JP2011073357A](https://patents.google.com/patent/JP2011073357A/ja)|
+|MEMS|上部電極評価         |[JP2011073358A](https://patents.google.com/patent/JP2011073358A/ja)|
+|MEMS|工程内早期不良検出      |[JP2013159036A](https://patents.google.com/patent/JP2013159036A/ja)|
+
+**研究報告3題・掲載4件（筆頭2題）／ 特許出願7件（単独6件）／ 確認済み登録1件**
+
+---
+
 > ⚠️ **注記**  
 > 本ページに記載された内容は、教育・整理目的で抽象化されたものであり、  
 > 実在の製造フロー・数値条件・機密情報を示すものではない。
