@@ -91,7 +91,7 @@ abstracted from non-public materials and structured for reproducibility and know
 
 ---
 
-📚 Publications & Patents
+## 📚 Publications & Patents
 
 Published research and patent activities in magnetic devices, semiconductor devices, and piezoelectric MEMS.
 
@@ -116,8 +116,6 @@ Patent Applications (2003–2012)
 |MEMS         |Early In-Process Defect Detection                      |[JP2013159036A](https://patents.google.com/patent/JP2013159036A/en)|
 
 3 research topics / 4 publications (2 as first author) / 7 patent applications (6 as sole inventor) / 1 confirmed patent grant
-
-────────
 
 ---
 
